@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : bch
+Version: U-2022.12
+Date   : Tue Dec 16 06:30:41 2025
+****************************************
+
+Library(s) Used:
+
+    slow (File: /home/raid7_2/course/cvsd/CBDK_IC_Contest/CIC/SynopsysDC/db/slow.db)
+
+Number of ports:                           82
+Number of nets:                         33442
+Number of cells:                        33257
+Number of combinational cells:          25089
+Number of sequential cells:              8168
+Number of macros/black boxes:               0
+Number of buf/inv:                       9437
+Number of references:                     197
+
+Combinational area:             228101.701883
+Buf/Inv area:                    39410.232805
+Noncombinational area:          212480.535662
+Macro/Black Box area:                0.000000
+Net Interconnect area:         4265402.626526
+
+Total cell area:                440582.237545
+Total area:                    4705984.864071
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area              Local cell area
+                                  --------------------  -------------------------------- 
+Hierarchical cell                 Absolute     Percent  Combi-       Noncombi-    Black-
+                                  Total        Total    national     national     boxes   Design
+--------------------------------  -----------  -------  -----------  -----------  ------  ---------
+bch                               440582.2375    100.0  228101.7019  212480.5357  0.0000  bch
+--------------------------------  -----------  -------  -----------  -----------  ------  ---------
+Total                                                   228101.7019  212480.5357  0.0000
+
+1
